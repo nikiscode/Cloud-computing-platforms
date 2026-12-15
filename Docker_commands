@@ -1,0 +1,120 @@
+Docker Commands
+These are commonly used Docker commands.
+Command	Explanation
+docker pull nginx	Downloads an image
+docker run nginx	Creates and starts a container
+docker build .	Builds an image
+docker ps	Displays running containers
+docker images	Displays downloaded images
+docker stop ID	Stops a container
+docker start ID	Starts a stopped container
+docker rm ID	Removes a container
+docker rmi ID	Removes an image
+docker exec -it ID bash	Opens a shell inside a running container
+Important: docker rm removes containers, whereas docker rmi removes images.
+3. Advanced Docker Topics
+1. Dockerfile
+A Dockerfile is a text file containing instructions to build a Docker image.
+
+Example:
+FROM python:3.12
+
+WORKDIR /app
+
+COPY requirements.txt .
+
+RUN pip install -r requirements.txt
+
+COPY . .
+
+CMD ["python", "app.py"]
+
+
+Explanation:
+- FROM – selects the base image.
+- WORKDIR – sets the working directory.
+- COPY – copies files.
+- RUN – executes commands during image building.
+- CMD – specifies the default command when the container starts.
+2. Docker Compose
+Docker Compose is a tool used to manage multiple containers using a single YAML configuration file.
+
+Example: Running a Flask application and MySQL database together.
+medium.com
+
+
+Command:
+docker compose up
+
+
+3. Docker Volumes
+Volumes are used to store data permanently, even when containers are removed.
+
+Example: Storing MySQL database information outside the container.
+docker volume create mydata
+
+
+Benefits:
+- Data persistence
+- Backup and recovery
+- Data sharing between containers
+4. Docker Networking
+Docker networking allows containers to communicate with each other and external networks.
+
+Types:
+- Bridge – connects containers on the same Docker host.
+- Host – shares the host network.
+- None – disables normal container networking.
+- Overlay – connects containers across Docker hosts.
+5. Container Lifecycle
+A container passes through different stages.
+medium.com
+
+
+Main stages:
+1. Created – container is created.
+2. Running – application is executing.
+3. Paused – container processes are temporarily suspended.
+4. Stopped – container is no longer running.
+5. Removed – container is deleted.
+6. Containerization
+Containerization is the process of packaging an application with its dependencies into a container.
+
+Benefits:
+- Portability
+- Isolation
+- Resource efficiency
+- Faster deployment
+7. Multi-stage Builds
+Multi-stage builds use multiple build stages in a Dockerfile to create smaller and more efficient final images.
+
+Example: Build a Java application in one stage and copy only the required output into the final image.
+8. Docker Security
+Docker security protects containers, images, and applications from unauthorized access and attacks.
+
+Important practices:
+- Use trusted images.
+- Avoid running containers as root.
+- Scan images for vulnerabilities.
+- Protect sensitive information.
+- Update Docker regularly.
+9. Docker Swarm
+Docker Swarm is Docker's native container orchestration tool.
+
+It helps:
+- Manage multiple Docker hosts.
+- Distribute containers.
+- Balance workloads.
+- Maintain application availability.
+10. Container Monitoring
+Container monitoring means tracking container performance and resource usage.
+
+Important metrics:
+- CPU usage
+- Memory usage
+- Network traffic
+- Disk usage
+- Container health
+Commands:
+docker stats
+docker logs CONTAINER_ID

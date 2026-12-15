@@ -1,0 +1,122 @@
+Important Comparisons
+Docker vs Virtual Machine
+bitovi.com
+
+
+Docker	Virtual Machine
+Uses containers	Uses virtual machines
+Lightweight	Heavyweight
+Shares host OS kernel	Runs a guest OS
+Faster startup	Slower startup
+Less resource usage	More resource usage
+Docker Image vs Container
+Image	Container
+Template	Running instance
+Read-only	Has a writable layer
+Used to create containers	Runs applications
+Can create many containers	Created from an image
+Docker vs Kubernetes
+Docker	Kubernetes
+Builds and runs containers	Orchestrates containers
+Manages individual containers	Manages container workloads
+Provides Docker Engine	Provides orchestration
+Used for containerization	Used for large-scale management
+Docker vs Podman
+Docker	Podman
+Uses Docker Daemon	Daemonless architecture
+Client-server architecture	Can operate without a central daemon
+Supports containers	Supports containers
+Popular container platform	Alternative container engine
+Containerization vs Virtualization
+- Containerization: Multiple isolated applications share the host OS kernel.
+- Virtualization: Multiple virtual machines run their own guest operating systems.
+5. Practical Docker Topics
+Here is a practical learning sequence.
+Step 1: Install Docker on Ubuntu
+sudo apt update
+docker --version
+
+
+Step 2: Download an image
+docker pull nginx
+
+
+Step 3: Run a container
+docker run -d -p 8080:80 nginx
+
+
+Step 4: Check containers
+docker ps
+
+
+Step 5: Create a Dockerfile
+
+Create a Dockerfile for a Python application.
+
+Step 6: Build your image
+docker build -t myapp .
+
+
+Step 7: Run your application
+docker run -p 5000:5000 myapp
+
+
+Step 8: Learn Docker Compose
+
+Run Flask and MySQL together.
+
+6. Docker and Kubernetes Relationship
+linkedin.com
+
+
+- Docker helps build and package applications into container images.
+- Kubernetes manages containerized applications across multiple machines.
+- Pods are the smallest deployable units in Kubernetes.
+- Nodes are machines that run Kubernetes workloads.
+- Clusters are groups of nodes managed by Kubernetes.
+Remember: Docker focuses on containerization, while Kubernetes focuses on container orchestration.
+7. Test Your Understanding
+Docker mini quiz
+0/5 answered
+
+1. What is a Docker image?
+A running application
+A read-only template
+A database
+A virtual machine
+
+
+
+2. Which command lists running containers?
+docker images
+docker pull
+docker ps
+docker build
+
+
+
+3. What is the purpose of Docker Compose?
+Manage multiple containers
+Delete images
+Install Ubuntu
+Monitor CPU only
+
+
+
+4. Which Docker feature provides persistent storage?
+Docker Hub
+Docker Volume
+Dockerfile
+Docker CLI
+
+
+
+5. What does Kubernetes do?
+Write code
+Create HTML
+Orchestrate containers
+Compile Python
+
+
+
+Submit answers

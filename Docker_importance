@@ -1,0 +1,12 @@
+Importance of Docker:
+
+Docker is a platform used to package and run applications in isolated containers.
+
+Key benefits:
+1. Portability: Runs applications on different systems.
+2. Consistency: Works the same across environments.
+3. Lightweight: Uses fewer resources than virtual machines.
+4. Isolation: Keeps applications and dependencies separate.
+5. Scalability: Easily runs multiple application instances.
+6. Fast Deployment: Makes application deployment quicker.
+In simple words: Docker makes applications easier to develop, test, deploy, and manage.

@@ -1,0 +1,62 @@
+Docker Fundamentals
+1. What is Docker?
+Docker is an open-source platform used to build, package, and run applications inside containers.
+
+Example: A Python application can be packaged with Python, Flask, and all required libraries so that it runs consistently on different computers.
+2. Importance of Docker
+- Portability – runs on different systems.
+- Consistency – provides the same environment everywhere.
+- Isolation – separates applications.
+- Scalability – allows multiple instances.
+- Fast deployment – starts applications quickly.
+3. Docker Architecture
+linkedin.com
+
+
+Docker follows a client-server architecture.
+
+Its main components are:
+- Docker Client: Sends commands.
+- Docker Daemon: Manages Docker objects.
+- Docker Host: Machine where Docker runs.
+- Docker Registry: Stores and distributes images.
+- Docker Objects: Images, containers, networks and volumes.
+4. Docker Engine
+Docker Engine is the core technology responsible for building and running containers.
+
+It consists of:
+- Docker Daemon
+- Docker CLI
+- REST API
+5. Docker Images
+A Docker image is a read-only template used to create containers.
+
+Example: An Ubuntu image can be used to create multiple Ubuntu containers.
+
+Command:
+docker pull ubuntu
+
+
+6. Docker Containers
+A container is a running instance of a Docker image.
+
+Example: Running an Ubuntu image creates an Ubuntu container.
+
+Command:
+docker run -it ubuntu
+
+
+7. Docker Hub
+Docker Hub is an online repository where developers store and share Docker images.
+
+Example: Downloading the Nginx image from Docker Hub.
+docker pull nginx
+
+
+8. Docker Registry
+A Docker Registry is a storage system used to store and distribute Docker images.
+
+Types:
+- Public Registry
+- Private Registry
+Docker Hub is a popular public registry.
